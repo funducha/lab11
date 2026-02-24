@@ -1,0 +1,60 @@
+body {
+    font-family: sans-serif;
+    background-color: #f4f4f4;
+    margin: 20px;
+}
+.container {
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.note {
+    border-bottom: 1px solid #eee;
+    padding: 15px 0;
+}
+.note:last-child {
+    border-bottom: none;
+}
+.note h3 {
+    margin: 0 0 10px 0;
+    color: #333;
+}
+.note p {
+    margin: 5px 0;
+    color: #666;
+}
+.note small {
+    color: #999;
+    font-size: 0.8em;
+}
+.add-form {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 2px solid #ddd;
+}
+.add-form h2 {
+    margin-top: 0;
+}
+.add-form input,
+.add-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+.add-form button {
+    background-color: #28a745;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.add-form button:hover {
+    background-color: #218838;
+}
